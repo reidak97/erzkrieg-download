@@ -12,6 +12,8 @@ Echtzeitstrategie für 1 bis 6 Spieler, für Windows. Deutsch und Englisch.
 
 **Alle Mitspieler brauchen dieselbe Version.** Sie steht im Hauptmenü unten rechts. Das Spiel aktualisiert sich nicht von selbst.
 
+**Was ist neu?** Steht bei jeder Version unter [Versionshinweise](https://github.com/reidak97/erzkrieg-download/releases).
+
 Die ausführliche Anleitung und alle Lizenzen liegen in der ZIP-Datei. Musik: Kevin MacLeod, [incompetech.com](https://incompetech.com), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ---
