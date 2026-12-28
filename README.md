@@ -20,7 +20,7 @@ Gegen den Computer oder per Code mit Freunden am Handy und am PC. Bisher nur auf
 
 ## Gut zu wissen
 
-**Alle Mitspieler brauchen dieselbe Version.** Sie steht im Hauptmenü unten rechts, ab 0.9.0 auch ein Hinweis, sobald es eine neuere gibt. Das Spiel aktualisiert sich nicht von selbst.
+**Alle Mitspieler brauchen dieselbe Version.** Gibt es eine neue, steht im Hauptmenü unten rechts „Jetzt aktualisieren“: ein Klick, und das Spiel lädt sie und startet neu. Das geht ab 0.14.0, ältere Versionen musst du noch einmal von Hand herunterladen.
 
 **Was ist neu?** Steht bei jeder Version unter [Versionshinweise](https://github.com/reidak97/frontbreaker-download/releases).
 
