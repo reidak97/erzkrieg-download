@@ -10,7 +10,7 @@ Echtzeitstrategie für 1 bis 6 Spieler, für Windows. Deutsch und Englisch.
 4. Zusammen: Bei allen muss Steam laufen und Erzkrieg offen sein. Einer eröffnet unter „Mehrspieler“ eine Partie und lädt die anderen ein.
    Steam zeigt dabei „Spacewar“ an, das ist richtig so.
 
-**Alle Mitspieler brauchen dieselbe Version.** Sie steht im Hauptmenü unten rechts. Das Spiel aktualisiert sich nicht von selbst.
+**Alle Mitspieler brauchen dieselbe Version.** Sie steht im Hauptmenü unten rechts, ab 0.9.0 auch ein Hinweis, sobald es eine neuere gibt. Das Spiel aktualisiert sich nicht von selbst.
 
 **Was ist neu?** Steht bei jeder Version unter [Versionshinweise](https://github.com/reidak97/erzkrieg-download/releases).
 
